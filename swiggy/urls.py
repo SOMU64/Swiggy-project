@@ -24,4 +24,6 @@ urlpatterns = [
     path('kabab/',kabab,name='kabab'),
     path('chips/',chips,name='chips'),
     path('dairymilk/',dairymilk,name='dairymilk'),
+    path('pizza/',pizza,name='pizza'),
+    path('chips/',chips,name='chips'),
 ]
